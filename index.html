@@ -1,0 +1,81 @@
+﻿<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Legal AI Assistant MVP — Dummy Prototype</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">نموذج داخلي تجريبي — Dummy Data Only</p>
+      <h1>المساعد القانوني الذكي</h1>
+      <p>واجهة توضيحية لمسار Telegram + Matter Workspace + RAG + Citations + Word Export.</p>
+    </div>
+    <div class="status-card">
+      <strong>حالة الحوكمة</strong>
+      <span>لا بيانات عملاء</span>
+      <span>لا نشر إنتاجي</span>
+      <span>مصرّح لفراس بالعرض التجريبي فقط</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <h2>ملف القضية التجريبي</h2>
+      <label>العنوان</label>
+      <input id="matterTitle" value="قضية تجريبية — مطالبة تعاقدية" />
+      <label>وصف مختصر</label>
+      <textarea id="matterDescription">ملف تجريبي لا يحتوي على أي بيانات عميل حقيقية.</textarea>
+      <button id="createMatter">إنشاء / تحديث ملف القضية</button>
+      <div id="matterOutput" class="output"></div>
+    </section>
+
+    <section class="panel">
+      <h2>المستندات التجريبية</h2>
+      <p>يحاكي الهدف: 15–20 ملف PDF/DOCX لكل قضية. الملفات هنا Dummy metadata فقط.</p>
+      <button id="loadDocs">تحميل 18 مستند تجريبي</button>
+      <button id="indexDocs">فهرسة المستندات</button>
+      <div id="docsOutput" class="output"></div>
+    </section>
+
+    <section class="panel wide">
+      <h2>سؤال عربي مع إجابة مدعومة بالمراجع</h2>
+      <label>السؤال</label>
+      <textarea id="question">ما الأساس النظامي التجريبي للمطالبة بالتعويض عند الإخلال بالعقد؟</textarea>
+      <div class="actions">
+        <button id="askSupported">إجابة مدعومة</button>
+        <button id="askUnsupported">اختبار الرفض عند عدم وجود سند</button>
+        <button id="exportWord">تصدير Word تجريبي</button>
+      </div>
+      <div id="answerOutput" class="answer"></div>
+    </section>
+
+    <section class="panel wide">
+      <h2>تحكم المشغّل / مكتبة المصادر السعودية</h2>
+      <p>مصادر قانونية سعودية معتمدة — بيانات توضيحية فقط لحين اعتماد المصدر الحقيقي.</p>
+      <button id="loadLibrary">عرض مصدر قانوني تجريبي</button>
+      <div id="libraryOutput" class="output"></div>
+    </section>
+  
+    <section class="panel wide">
+      <h2>Feras Meeting Checklist</h2>
+      <p>Use this demo once with the client, collect complete answers, then submit the CDOP handoff-back. Do not promise pricing, delivery date, production deployment, or legal/compliance certification.</p>
+      <ol>
+        <li>Show the dummy matter workspace.</li>
+        <li>Show cited Arabic answer behavior.</li>
+        <li>Show draft memo export concept.</li>
+        <li>Show refusal when sources are missing.</li>
+        <li>Collect all client requirements before leaving the meeting.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <strong>تنبيه:</strong> هذا النموذج مساعد بحث وصياغة فقط، وليس رأياً قانونياً نهائياً. هذا رابط عرض تجريبي ببيانات وهمية فقط؛ لا يستخدم بيانات عملاء ولا يقدّم رأياً قانونياً نهائياً.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
